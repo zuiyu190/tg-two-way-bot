@@ -9,7 +9,7 @@
 # CAS_API_KEY（可选）在 Cloudflare 后台 Worker 的
 # Settings → Variables 里以 Secret 形式添加，同步部署不会覆盖它们。
 
-name = "tgbot"
+name = "tg"
 main = "worker.js"
 compatibility_date = "2026-11-16"
 workers_dev = true
