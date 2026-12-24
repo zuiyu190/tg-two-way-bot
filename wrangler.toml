@@ -16,7 +16,7 @@ workers_dev = true
 
 [vars]
 # 管理群 chat_id（-100 开头），改成你自己的
-ADMIN_CHAT_ID = "-1005975665192"
+ADMIN_CHAT_ID = "-1006027923905"
 
 # KV 命名空间：先在 Cloudflare 后台 Workers & Pages → KV 创建，
 # 把命名空间 ID 填到 id 里（绑定名必须是 BOT_DATA）
