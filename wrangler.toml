@@ -29,5 +29,5 @@ id = "tgbotkv"
 # 不想用 D1 就把下面四行删掉，机器人会自动退回 KV 存储。
 [[d1_databases]]
 binding = "BOT_DB"
-database_name = "tgbot-antispam"
+database_name = "tgbotd1"
 database_id = "6b35495b-8ef2-4d13-be56-8492d9e09c79"
