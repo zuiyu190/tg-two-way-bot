@@ -22,7 +22,7 @@ ADMIN_CHAT_ID = "-1005975665192"
 # 把命名空间 ID 填到 id 里（绑定名必须是 BOT_DATA）
 [[kv_namespaces]]
 binding = "BOT_DATA"
-id = "tgbotkv"
+id = "3b96eb6ff19d4371946828fd40370cbb"
 
 # D1 数据库（可选但推荐）：在后台 Workers & Pages → D1 创建后，
 # 把 database_name 和 database_id 改成你的（绑定名必须是 BOT_DB）。
